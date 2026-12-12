@@ -25,6 +25,7 @@ It supports creating, viewing and deleting workouts and exercises, as well as ad
 
 ```bash
 git clone https://github.com/evragitonga/module-5-summative-lab-2.git
+cd module-5-summative-lab-2/
 cd server/
 ```
 
