@@ -21,7 +21,7 @@ class Exercise(db.Model):
 class Workout(db.Model):
     __tablename__ = "workout"
     id = db.Column(db.Integer,primary_key = True)
-    date = db.Column(db.Date,default=date.today,nullable=False)
+    date = db.Column(db.Date,nullable=False)
     duration_minutes = db.Column(db.Integer,nullable=False)
     notes = db.Column(db.String(300))
     workoutexercise = db.relationship("WorkoutExercise",back_populates="workout")
