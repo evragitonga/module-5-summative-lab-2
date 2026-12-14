@@ -76,7 +76,7 @@ The application runs at `http://127.0.0.1:5555`.
 - `GET /` – Returns a welcome message.
 
 ### Workouts
-- `GET /workouts` – Gets all workouts.
+- `GET /workouts` – Gets all workouts. 
 - `GET /workouts/<id>` – Gets one workout and its associated exercises.
 - `POST /workouts` – Creates a workout.
 - `DELETE /workouts/<id>` – Deletes a workout.
@@ -91,6 +91,8 @@ The application runs at `http://127.0.0.1:5555`.
 - `GET /workout-exercise` – Gets all workout-exercise associations.
 - `POST /workouts/<w_id>/exercises/<e_id>/workout_exercises` – Adds an exercise to a workout with reps, sets and duration_seconds.
 
+### How to send date ###
+- in workouts in the date field send date in this format "YYYY-MM-DD"
 ## Project Structure
 
 ```text
